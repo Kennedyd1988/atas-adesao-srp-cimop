@@ -1,0 +1,1 @@
+Página Atas de Adesão – SRP. Para incluir adesão real, envie o PDF em arquivos/atas-adesao-srp/ e atualize dados/atas-adesao-srp.json.
